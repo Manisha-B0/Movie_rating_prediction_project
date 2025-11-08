@@ -1,0 +1,8 @@
+
+Movie Rating Prediction Report
+------------------------------
+Mean Absolute Error: 1.08
+Mean Squared Error: 1.79
+R² Score: 0.04
+
+Model trained on 6335 samples and tested on 1584 samples.
